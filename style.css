@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#slider {
+   padding: 70px 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+#slider h1 {
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.slider-content {
+    border: 1px solid #3e3e3e;
+    text-align: center;
+    padding-bottom: 10px;
+}
+.slider-content .map{width: 130px;}
+.slider-content .img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+}
+.text p {
+    font-size: 7px;
+    margin:  25px 0;
+}
+.slider-content button {
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+.slider-content button:hover{background-color: #c5aadf;
+cursor: pointer;}
+.swiper-button-next,.swiper-button-prev{color: black!important;}
+@media screen and (min-width: 768px) {
+    .text p {
+    font-size: 13px;
+    margin:  25px 0;
+}
+    #slider h1 {font-size: 30px;}
+}

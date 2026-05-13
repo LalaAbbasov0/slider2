@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>slider2</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <section id="slider">
+            <h1>Azərbaycanı kəşf et</h1>
+            <div class="swiper mySwiper swiper-initialized swiper-horizontal swiper-backface-hidden">
+                <div class="swiper-wrapper" id="swiper-wrapper-7bdb1557e782de51" aria-live="polite" style="transition-duration: 0ms; transform: translate3d(0px, 0px, 0px); transition-delay: 0ms;">
+                    <div class="swiper-slide swiper-slide-active" role="group" aria-label="1 / 4" style="width: 134px; margin-right: 10px;">
+                        <div class="slider-content">
+                            <div class="image">
+                                <img src="img/gence.jpg" alt="" class="img" />
+                                <img src="img/ganja.webp" alt="" class="map" />
+                            </div>
+                            <div class="text">
+                                 <h3>Gəncə</h3>
+                                <p>MƏDƏNİYYƏTİ&amp;TARIXI/TƏBİƏTİ/GƏZMƏLİ YERLƏR/</p>
+                                <button> ƏTRAFLI</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide swiper-slide-next" role="group" aria-label="2 / 4" style="width: 134px; margin-right: 10px;">
+                        <div class="slider-content">
+                            <div class="image">
+                                <img src="img/qebele.jpg" alt="" class="img" />
+                                <img src="img/qabala.png" alt="" class="map" />
+                            </div>
+                            <div class="text">
+                                <h3>Qəbələ</h3>
+                                <p>MƏDƏNİYYƏTİ&amp;TARIXI/TƏBİƏTİ/GƏZMƏLİ YERLƏR/</p>
+                                <button> ƏTRAFLI</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" role="group" aria-label="3 / 4" style="width: 134px; margin-right: 10px;">
+                        <div class="slider-content">
+                            <div class="image">
+                                <img src="img/şeki.jpg" alt="" class="img" />
+                                <img src="img/map.png" alt="" class="map" />
+                            </div>
+                            <div class="text">
+                                <h3>Şəki</h3>
+                                <p>MƏDƏNİYYƏTİ&amp;TARIXI/TƏBİƏTİ/GƏZMƏLİ YERLƏR/</p>
+                                <button> ƏTRAFLI</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide" role="group" aria-label="4 / 4" style="width: 134px; margin-right: 10px;">
+                        <div class="slider-content">
+                            <div class="image">
+                                <img src="img/baki.jpg" alt="" class="img" />
+                            <img src="img/map.png" alt="" class="map" />
+                            </div>
+                            <div class="text">
+                                <h3>Bakı</h3>
+                                <p>MƏDƏNİYYƏTİ&amp;TARIXI/TƏBİƏTİ/GƏZMƏLİ YERLƏR/</p>
+                                <button> ƏTRAFLI</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next" tabindex="0" role="button" aria-label="Next slide"><svg class="swiper-navigation-icon" width="11" height="20" viewBox="0 0 11 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.38296 20.0762C0.111788 19.805 0.111788 19.3654 0.38296 19.0942L9.19758 10.2796L0.38296 1.46497C0.111788 1.19379 0.111788 0.754138 0.38296 0.482966C0.654131 0.211794 1.09379 0.211794 1.36496 0.482966L10.4341 9.55214C10.8359 9.9539 10.8359 10.6053 10.4341 11.007L1.36496 20.0762C1.09379 20.3474 0.654131 20.3474 0.38296 20.0762Z" fill="currentColor"></path></svg></div>
+                <div class="swiper-button-prev swiper-button-disabled" tabindex="-1" role="button" aria-label="Previous slide" aria-disabled="true"><svg class="swiper-navigation-icon" width="11" height="20" viewBox="0 0 11 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.38296 20.0762C0.111788 19.805 0.111788 19.3654 0.38296 19.0942L9.19758 10.2796L0.38296 1.46497C0.111788 1.19379 0.111788 0.754138 0.38296 0.482966C0.654131 0.211794 1.09379 0.211794 1.36496 0.482966L10.4341 9.55214C10.8359 9.9539 10.8359 10.6053 10.4341 11.007L1.36496 20.0762C1.09379 20.3474 0.654131 20.3474 0.38296 20.0762Z" fill="currentColor"></path></svg></div>
+            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+        </section>
+        
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script>
+            const swiper = new Swiper('.mySwiper', {
+                slidesPerView: 1, 
+                spaceBetween: 10,
+                navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+                },
+                breakpoints: {
+                640: {
+                    slidesPerView: 2,
+                    spaceBetween: 20
+                },
+                992: {
+                    slidesPerView: 3,
+                    spaceBetween: 30
+                },
+                1200: {
+                    slidesPerView: 4,
+                    spaceBetween: 20
+                }
+                }
+                });
+        </script>
+    </body>
+</html>
